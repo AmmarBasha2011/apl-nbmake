@@ -1,20 +1,20 @@
 {
-  "name": "nbmake",
-  "package": "nbmake",
-  "version": "1.0.0",
-  "title": "مكتبة nbmake — مكتبة nbmake للغة APL للغة APL",
-  "description": "مكتبة nbmake للغة APL. كلمات عربية للغة APL تلف حزمة nbmake.",
-  "entry": "nbmake_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nbmake"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nbmake"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nbmake"
+ "name": "nbmake",
+ "package": "nbmake",
+ "version": "1.0.0",
+ "title": "مكتبة nbmake للغة APL",
+ "description": "مكتبة nbmake للغة APL. كلمات عربية للغة APL تلف حزمة nbmake.",
+ "entry": "nbmake_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nbmake"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nbmake"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nbmake"
 }
