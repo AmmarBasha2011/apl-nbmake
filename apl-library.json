@@ -3,7 +3,7 @@
  "package": "nbmake",
  "version": "1.0.0",
  "title": "مكتبة nbmake للغة APL",
- "description": "مكتبة nbmake للغة APL. كلمات عربية للغة APL تلف حزمة nbmake.",
+ "description": "تشغيل دفاتر Jupyter داخل pytest بأسماء عربية: جمع الدفاتر وتقارير الفشل.",
  "entry": "nbmake_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
