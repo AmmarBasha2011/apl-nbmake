@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة nbmake للغة APL
 
 مكتبة nbmake للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nbmake`.
